@@ -1,0 +1,17 @@
+{
+  "contatoValido": {
+    "nome": "João Silva",
+    "telefone": "11999998888",
+    "email": "joao.silva@email.com"
+  },
+  "contatoParaEditar": {
+    "nome": "Contato para Editar",
+    "telefone": "11966665555",
+    "email": "editar@email.com"
+  },
+  "contatoParaRemover": {
+    "nome": "Contato para Remover",
+    "telefone": "11955554444",
+    "email": "remover@email.com"
+  }
+}
